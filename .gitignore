@@ -1,0 +1,11 @@
+*.dll
+*.dksh
+*.nro
+*.elf
+*.o
+*.a
+*.bin
+*.bak*
+Cache/
+build/
+__pycache__/

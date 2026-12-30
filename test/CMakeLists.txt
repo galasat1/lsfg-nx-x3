@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(lsw_link_test CXX C)
+add_subdirectory(.. lsfg_switch)
+add_executable(lsw_link_test main.cpp)
+target_link_libraries(lsw_link_test PRIVATE lsfg_switch deko3d nx)
